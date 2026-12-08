@@ -1,12 +1,21 @@
+
+
+
+---
+
 # Scientific Calculator – Online Mathematical Calculator
 
 A browser-based **Scientific Calculator** built with HTML5, CSS3, and JavaScript. The application provides basic arithmetic operations and scientific functions, including square root, logarithms, trigonometric calculations, exponential functions, and power operations.
 
 The calculator combines a straightforward interface with JavaScript functions for input handling, operation selection, mathematical computation, and result display.
 
+---
+
 ## Live Demo
 
 [Open Scientific Calculator](https://aminbiography.github.io/calculator/)
+
+---
 
 ## Project Overview
 
@@ -14,9 +23,13 @@ The Scientific Calculator is a front-end web application designed to perform eve
 
 The interface includes a numerical keypad, arithmetic operators, a calculation display, and scientific function buttons. Its JavaScript logic manages operands, selected operations, calculation execution, and display updates.
 
+---
+
 ## Project Objective
 
 The objective of this project is to develop a functional browser-based calculator while exploring mathematical operations, JavaScript logical functions, conditional statements, event handling, and dynamic user interface updates.
+
+---
 
 ## Features
 
@@ -30,11 +43,15 @@ The objective of this project is to develop a functional browser-based calculato
 - **Responsive Interface:** CSS media queries adapt the calculator layout for smaller screens.
 - **Interactive Buttons:** Perform calculations through JavaScript event handlers.
 
+---
+
 ## Logical Functions
 
 Logical functions are the core JavaScript functions responsible for managing calculator input, maintaining its calculation state, selecting mathematical operations, and displaying results.
 
 Rather than treating the calculator as a collection of buttons, its implementation uses separate functions to control the calculation process.
+
+---
 
 ### 1. `appendNumber(number)`
 
@@ -57,6 +74,8 @@ function appendNumber(number) {
 }
 ```
 
+---
+
 ### 2. `setOperation(operation)`
 
 **Purpose:** Selects the mathematical operator for a calculation.
@@ -78,6 +97,8 @@ function setOperation(operation) {
     isSecondOperand = true;
 }
 ```
+
+---
 
 ### 3. `calculateResult()`
 
@@ -106,6 +127,8 @@ function calculateResult() {
     }
 }
 ```
+
+---
 
 ### 4. `calculateFunction(func)`
 
@@ -166,6 +189,8 @@ function calculateFunction(func) {
 }
 ```
 
+---
+
 ### 5. `clearDisplay()`
 
 **Purpose:** Clears the calculator and resets its internal variables.
@@ -188,6 +213,8 @@ function clearDisplay() {
 }
 ```
 
+---
+
 ### Calculator State Variables
 
 The calculator uses JavaScript variables to manage the current calculation.
@@ -200,6 +227,8 @@ The calculator uses JavaScript variables to manage the current calculation.
 | `secondOperand` | Stores the second numerical input |
 | `isSecondOperand` | Determines which operand receives the next input |
 
+---
+
 ### Logical Flow
 
 The calculator follows this general execution sequence:
@@ -210,6 +239,8 @@ The calculator follows this general execution sequence:
 4. **Calculation:** The application executes the selected operation.
 5. **Result Display:** The calculated result appears on the display.
 6. **State Reset:** The result becomes available as the next first operand, or the user can clear the calculator.
+
+---
 
 ## Mathematical Functions
 
@@ -232,6 +263,8 @@ The calculator uses JavaScript's built-in `Math` object to perform scientific ca
 
 **Note:** JavaScript trigonometric functions interpret input angles in radians, not degrees.
 
+---
+
 ## Technologies Used
 
 - **HTML5:** Structures the calculator interface and input elements.
@@ -239,6 +272,8 @@ The calculator uses JavaScript's built-in `Math` object to perform scientific ca
 - **JavaScript:** Controls calculator operations, logical functions, and mathematical computations.
 - **JavaScript Math Object:** Provides built-in scientific mathematical functions.
 - **CSS Grid:** Organizes numerical and operation buttons.
+
+---
 
 ## Project Structure
 
@@ -248,6 +283,8 @@ calculator/
 ├── index.html    # HTML structure, embedded CSS, and JavaScript
 └── README.md     # Project documentation
 ```
+
+---
 
 ## Getting Started
 
@@ -269,6 +306,8 @@ Open `index.html` in your preferred web browser.
 
 No additional package installation or build process is required.
 
+---
+
 ## Responsive Design
 
 The calculator uses CSS media queries to adjust its layout for smaller screens.
@@ -276,6 +315,8 @@ The calculator uses CSS media queries to adjust its layout for smaller screens.
 - The main calculator layout uses a four-column CSS Grid.
 - At viewport widths below 600px, the container and button dimensions are adjusted.
 - At viewport widths below 400px, the calculator changes to a two-column layout.
+
+---
 
 ## Project Limitations
 
@@ -285,6 +326,8 @@ The calculator uses CSS media queries to adjust its layout for smaller screens.
 - Input validation and advanced mathematical expression parsing are not implemented.
 - The application does not include calculation history or persistent storage.
 - The scientific functions operate on the current display value.
+
+---
 
 ## Potential Enhancements
 
@@ -297,23 +340,13 @@ The calculator uses CSS media queries to adjust its layout for smaller screens.
 - Improve accessibility and interface responsiveness.
 - Add additional mathematical constants such as π and e.
 
+---
+
 ## Author
 
 **Mohammad Aminul Islam**
 
 GitHub: [aminbiography](https://github.com/aminbiography/)
-
-## License
-
-This project is licensed under the MIT License.
-
-Copyright (c) 2026 Mohammad Aminul Islam
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
